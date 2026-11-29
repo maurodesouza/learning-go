@@ -9,7 +9,7 @@ import (
 	"github.com/maurodesouza/learning-go/src/classes/interfaces"
 )
 
-const CURRENT_CLASS = "once_and_atomic"
+const CURRENT_CLASS = "cond"
 
 func init() {
 	fmt.Println("initializing package")
@@ -69,5 +69,7 @@ func main() {
 		goroutines.LessonRWMutex()
 	case "once_and_atomic":
 		goroutines.LessonOnceAndAtomic()
+	case "cond":
+		goroutines.LessonCond()
 	}
 }
