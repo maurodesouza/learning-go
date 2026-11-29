@@ -9,7 +9,7 @@ import (
 	"github.com/maurodesouza/learning-go/src/classes/interfaces"
 )
 
-const CURRENT_CLASS = "wrapping"
+const CURRENT_CLASS = "panic_and_recover"
 
 func init() {
 	fmt.Println("initializing package")
@@ -55,5 +55,7 @@ func main() {
 		errorslesson.LessonErrors()
 	case "wrapping":
 		errorslesson.LessonWrapping()
+	case "panic_and_recover":
+		errorslesson.LessonPanicAndRecover()
 	}
 }
