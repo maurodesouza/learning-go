@@ -7,7 +7,7 @@ import (
 	"github.com/maurodesouza/learning-go/src/classes/goroutines"
 )
 
-const CURRENT_CLASS = "flow_control"
+const CURRENT_CLASS = "arrays"
 
 func init() {
 	fmt.Println("initializing package")
@@ -25,5 +25,7 @@ func main() {
 		goroutines.LessonWaitGroup()
 	case "flow_control":
 		basic.LessonFlowControl()
+	case "arrays":
+		basic.LessonArrays()
 	}
 }
