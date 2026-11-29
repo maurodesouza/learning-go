@@ -7,7 +7,7 @@ import (
 	"github.com/maurodesouza/learning-go/src/classes/goroutines"
 )
 
-const CURRENT_CLASS = "packages"
+const CURRENT_CLASS = "generics"
 
 func init() {
 	fmt.Println("initializing package")
@@ -41,5 +41,7 @@ func main() {
 		basic.LessonMethods()
 	case "packages":
 		basic.LessonPackages()
+	case "generics":
+		basic.LessonGenerics()
 	}
 }
