@@ -7,9 +7,10 @@ import (
 	errorslesson "github.com/maurodesouza/learning-go/src/classes/errors"
 	"github.com/maurodesouza/learning-go/src/classes/goroutines"
 	"github.com/maurodesouza/learning-go/src/classes/interfaces"
+	"github.com/maurodesouza/learning-go/src/exercises"
 )
 
-const CURRENT_CLASS = "worker_pool"
+const CURRENT_CLASS = "exercises" // any value that isn't a class runs the exercises
 
 func init() {
 	fmt.Println("initializing package")
@@ -75,5 +76,7 @@ func main() {
 		goroutines.LessonContext()
 	case "worker_pool":
 		goroutines.LessonWorkerPool()
+	default:
+		exercises.Exec()
 	}
 }
