@@ -4,7 +4,7 @@ import "fmt"
 
 // Pick the exercise to run. Exercises run when CURRENT_CLASS in src/main.go
 // doesn't match any class.
-const CURRENT_EXERCISE = "prime numbers"
+const CURRENT_EXERCISE = "catch typed words"
 
 func Exec() {
 	switch CURRENT_EXERCISE {
@@ -12,6 +12,8 @@ func Exec() {
 		execFactorial()
 	case "prime numbers":
 		execPrimeNumbers()
+	case "catch typed words":
+		execCatchTypedWords()
 	default:
 		fmt.Println("Hello!")
 	}
