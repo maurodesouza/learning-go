@@ -9,7 +9,7 @@ import (
 	"github.com/maurodesouza/learning-go/src/classes/interfaces"
 )
 
-const CURRENT_CLASS = "context"
+const CURRENT_CLASS = "worker_pool"
 
 func init() {
 	fmt.Println("initializing package")
@@ -73,5 +73,7 @@ func main() {
 		goroutines.LessonCond()
 	case "context":
 		goroutines.LessonContext()
+	case "worker_pool":
+		goroutines.LessonWorkerPool()
 	}
 }
