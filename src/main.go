@@ -9,7 +9,7 @@ import (
 	"github.com/maurodesouza/learning-go/src/classes/interfaces"
 )
 
-const CURRENT_CLASS = "channels"
+const CURRENT_CLASS = "buffered_channels"
 
 func init() {
 	fmt.Println("initializing package")
@@ -59,5 +59,7 @@ func main() {
 		errorslesson.LessonPanicAndRecover()
 	case "channels":
 		goroutines.LessonChannels()
+	case "buffered_channels":
+		goroutines.LessonBufferedChannels()
 	}
 }
