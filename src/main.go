@@ -9,7 +9,7 @@ import (
 	"github.com/maurodesouza/learning-go/src/classes/interfaces"
 )
 
-const CURRENT_CLASS = "select"
+const CURRENT_CLASS = "mutex"
 
 func init() {
 	fmt.Println("initializing package")
@@ -63,5 +63,7 @@ func main() {
 		goroutines.LessonBufferedChannels()
 	case "select":
 		goroutines.LessonSelect()
+	case "mutex":
+		goroutines.LessonMutex()
 	}
 }
