@@ -4,11 +4,12 @@ import (
 	"fmt"
 
 	"github.com/maurodesouza/learning-go/src/classes/basic"
+	errorslesson "github.com/maurodesouza/learning-go/src/classes/errors"
 	"github.com/maurodesouza/learning-go/src/classes/goroutines"
 	"github.com/maurodesouza/learning-go/src/classes/interfaces"
 )
 
-const CURRENT_CLASS = "type_assertions"
+const CURRENT_CLASS = "errors"
 
 func init() {
 	fmt.Println("initializing package")
@@ -50,5 +51,7 @@ func main() {
 		interfaces.LessonEmbedding()
 	case "type_assertions":
 		interfaces.LessonTypeAssertions()
+	case "errors":
+		errorslesson.LessonErrors()
 	}
 }
