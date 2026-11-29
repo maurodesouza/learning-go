@@ -9,7 +9,7 @@ import (
 	"github.com/maurodesouza/learning-go/src/classes/interfaces"
 )
 
-const CURRENT_CLASS = "rw_mutex"
+const CURRENT_CLASS = "once_and_atomic"
 
 func init() {
 	fmt.Println("initializing package")
@@ -67,5 +67,7 @@ func main() {
 		goroutines.LessonMutex()
 	case "rw_mutex":
 		goroutines.LessonRWMutex()
+	case "once_and_atomic":
+		goroutines.LessonOnceAndAtomic()
 	}
 }
