@@ -5,9 +5,10 @@ import (
 
 	"github.com/maurodesouza/learning-go/src/classes/basic"
 	"github.com/maurodesouza/learning-go/src/classes/goroutines"
+	"github.com/maurodesouza/learning-go/src/classes/interfaces"
 )
 
-const CURRENT_CLASS = "generics"
+const CURRENT_CLASS = "interfaces"
 
 func init() {
 	fmt.Println("initializing package")
@@ -43,5 +44,7 @@ func main() {
 		basic.LessonPackages()
 	case "generics":
 		basic.LessonGenerics()
+	case "interfaces":
+		interfaces.LessonInterfaces()
 	}
 }
