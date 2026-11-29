@@ -9,7 +9,7 @@ import (
 	"github.com/maurodesouza/learning-go/src/classes/interfaces"
 )
 
-const CURRENT_CLASS = "cond"
+const CURRENT_CLASS = "context"
 
 func init() {
 	fmt.Println("initializing package")
@@ -71,5 +71,7 @@ func main() {
 		goroutines.LessonOnceAndAtomic()
 	case "cond":
 		goroutines.LessonCond()
+	case "context":
+		goroutines.LessonContext()
 	}
 }
