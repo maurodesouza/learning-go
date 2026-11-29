@@ -7,7 +7,7 @@ import (
 	"github.com/maurodesouza/learning-go/src/classes/goroutines"
 )
 
-const CURRENT_CLASS = "pointers"
+const CURRENT_CLASS = "methods"
 
 func init() {
 	fmt.Println("initializing package")
@@ -37,5 +37,7 @@ func main() {
 		basic.LessonStructs()
 	case "pointers":
 		basic.LessonPointers()
+	case "methods":
+		basic.LessonMethods()
 	}
 }
