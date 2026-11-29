@@ -9,7 +9,7 @@ import (
 	"github.com/maurodesouza/learning-go/src/classes/interfaces"
 )
 
-const CURRENT_CLASS = "errors"
+const CURRENT_CLASS = "wrapping"
 
 func init() {
 	fmt.Println("initializing package")
@@ -53,5 +53,7 @@ func main() {
 		interfaces.LessonTypeAssertions()
 	case "errors":
 		errorslesson.LessonErrors()
+	case "wrapping":
+		errorslesson.LessonWrapping()
 	}
 }
