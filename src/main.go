@@ -8,7 +8,7 @@ import (
 	"github.com/maurodesouza/learning-go/src/classes/interfaces"
 )
 
-const CURRENT_CLASS = "interfaces"
+const CURRENT_CLASS = "embedding"
 
 func init() {
 	fmt.Println("initializing package")
@@ -46,5 +46,7 @@ func main() {
 		basic.LessonGenerics()
 	case "interfaces":
 		interfaces.LessonInterfaces()
+	case "embedding":
+		interfaces.LessonEmbedding()
 	}
 }
