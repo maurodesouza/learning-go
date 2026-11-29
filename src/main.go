@@ -7,7 +7,7 @@ import (
 	"github.com/maurodesouza/learning-go/src/classes/goroutines"
 )
 
-const CURRENT_CLASS = "maps"
+const CURRENT_CLASS = "strings_and_runes"
 
 func init() {
 	fmt.Println("initializing package")
@@ -31,5 +31,7 @@ func main() {
 		basic.LessonSlices()
 	case "maps":
 		basic.LessonMaps()
+	case "strings_and_runes":
+		basic.LessonStringsAndRunes()
 	}
 }
