@@ -9,7 +9,7 @@ import (
 	"github.com/maurodesouza/learning-go/src/classes/interfaces"
 )
 
-const CURRENT_CLASS = "panic_and_recover"
+const CURRENT_CLASS = "channels"
 
 func init() {
 	fmt.Println("initializing package")
@@ -57,5 +57,7 @@ func main() {
 		errorslesson.LessonWrapping()
 	case "panic_and_recover":
 		errorslesson.LessonPanicAndRecover()
+	case "channels":
+		goroutines.LessonChannels()
 	}
 }
