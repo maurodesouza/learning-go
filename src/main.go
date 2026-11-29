@@ -7,7 +7,7 @@ import (
 	"github.com/maurodesouza/learning-go/src/classes/goroutines"
 )
 
-const CURRENT_CLASS = "arrays"
+const CURRENT_CLASS = "slices"
 
 func init() {
 	fmt.Println("initializing package")
@@ -27,5 +27,7 @@ func main() {
 		basic.LessonFlowControl()
 	case "arrays":
 		basic.LessonArrays()
+	case "slices":
+		basic.LessonSlices()
 	}
 }
