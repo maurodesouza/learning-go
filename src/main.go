@@ -9,7 +9,7 @@ import (
 	"github.com/maurodesouza/learning-go/src/classes/interfaces"
 )
 
-const CURRENT_CLASS = "mutex"
+const CURRENT_CLASS = "rw_mutex"
 
 func init() {
 	fmt.Println("initializing package")
@@ -65,5 +65,7 @@ func main() {
 		goroutines.LessonSelect()
 	case "mutex":
 		goroutines.LessonMutex()
+	case "rw_mutex":
+		goroutines.LessonRWMutex()
 	}
 }
